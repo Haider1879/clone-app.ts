@@ -8,6 +8,7 @@ import { defineConfig, globalIgnores } from 'eslint/config'
 export default defineConfig([
   globalIgnores(['dist']),
   {
+    //My nameis haider
     files: ['**/*.{ts,tsx}'],
     extends: [
       js.configs.recommended,
