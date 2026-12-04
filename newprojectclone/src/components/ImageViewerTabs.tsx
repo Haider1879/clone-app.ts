@@ -10,7 +10,7 @@ interface ImageViewerTabsProps {
   onSelect: (key: string) => void;
   hasFile: boolean;
 }
-
+//My name is haider
 export default function ImageViewerTabs({ tabs, activeKey, onSelect, hasFile }: ImageViewerTabsProps) {
   const active = tabs.find((t) => t.key === activeKey);
 
